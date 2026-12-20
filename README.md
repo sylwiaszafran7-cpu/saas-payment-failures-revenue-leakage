@@ -166,4 +166,4 @@ In the sandbox, tables and views expire after 60 days. Upload the CSV and run th
 
 ---
 
-**Sylwia Szafran** · Finance × Data × Technology · [LinkedIn](https://www.linkedin.com/in/PASTE-LINKEDIN-HERE)
+**Sylwia Szafran** · Finance × Data × Technology · [LinkedIn](https://www.linkedin.com/in/sylwia-szafran/)
