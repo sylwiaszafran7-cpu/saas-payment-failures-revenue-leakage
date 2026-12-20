@@ -1,0 +1,17 @@
+[
+  {"name": "transaction_id",    "type": "STRING", "mode": "NULLABLE"},
+  {"name": "invoice_id",        "type": "STRING", "mode": "NULLABLE"},
+  {"name": "customer_id",       "type": "STRING", "mode": "NULLABLE"},
+  {"name": "customer_segment",  "type": "STRING", "mode": "NULLABLE"},
+  {"name": "subscription_plan", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "billing_cycle",     "type": "STRING", "mode": "NULLABLE"},
+  {"name": "country",           "type": "STRING", "mode": "NULLABLE"},
+  {"name": "payment_method",    "type": "STRING", "mode": "NULLABLE"},
+  {"name": "payment_provider",  "type": "STRING", "mode": "NULLABLE"},
+  {"name": "amount_usd",        "type": "STRING", "mode": "NULLABLE"},
+  {"name": "status",            "type": "STRING", "mode": "NULLABLE"},
+  {"name": "failure_reason",    "type": "STRING", "mode": "NULLABLE"},
+  {"name": "is_retry",          "type": "STRING", "mode": "NULLABLE"},
+  {"name": "attempt_number",    "type": "STRING", "mode": "NULLABLE"},
+  {"name": "transaction_date",  "type": "STRING", "mode": "NULLABLE"}
+]
